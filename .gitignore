@@ -4,3 +4,4 @@
 *.json
 data/*
 public_lev_*/*
+__pycache__/*
