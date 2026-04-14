@@ -1,0 +1,6 @@
+.env
+.venv
+*.csv
+*.json
+data/*
+public_lev_*/*
